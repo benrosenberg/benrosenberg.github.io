@@ -59,6 +59,7 @@
             --tag-blue-bg: #458588;
             --tag-purple-bg: #b16286;
             --tag-orange-bg: #d65d0e;
+            --tag-yellowgreen-bg: #9dd60e7d;
         }
 
         body {
@@ -169,6 +170,10 @@
 
         .tag.series {
             background: var(--tag-orange-bg);
+        }
+
+        .tag.type {
+            background: var(--tag-yellowgreen-bg);
         }
 
         /* Typography */
@@ -838,7 +843,7 @@
                 </div>
                 <div class="book-content">
                     <div class="tag-container">
-                        <span class="tag genre">Essays</span>
+                        <span class="tag type">Essays</span>
                         <span class="tag bookclub">Book Club</span>
                     </div>
                     <span class="status">Finished: June 2026</span>
@@ -1190,6 +1195,35 @@
                             </span>
                         </div>
                         <label for="book15" class="read-more-label"></label>
+                    </div>
+                    <!-- <div class="rating">★★★★☆</div> -->
+                </div>
+            </article>
+
+            <article class="book-row">
+                <div class="book-cover">
+                    <img src="thumbnails/forster_the_machine_stops.jpg" alt="Book Cover">
+                </div>
+                <div class="book-content">
+                    <div class="tag-container">
+                        <span class="tag genre">Sci-Fi</span>
+                        <span class="tag type">Short story</span>
+                    </div>
+                    <span class="status">Finished: December 2026</span>
+                    <h2>The Machine Stops</h2>
+                    <p class="author">by E. M. Forster</p>
+
+                    <div class="review-wrapper">
+                        <input type="checkbox" id="book16" class="read-more-check">
+                        <div class="review">
+                            Prescient short story.
+                            <span class="more-text">
+                                <p>
+                                    Made me think of an article I read recently in the NYT about how with AI on the loose, it'd be easier than ever for a malicious actor to take various parts of our infrastructure (water, electricity, gas, etc.) offline, and how we should prepare for it. The article itself was kind of out of its depth w.r.t. the actual knowledge of how AI works and what the threats are, but the idea that we have dependencies on so many things that we take for granted seemed to be echoed by this short story (although I think said dependencies were only part of the point of the story).
+                                </p>
+                            </span>
+                        </div>
+                        <label for="book16" class="read-more-label"></label>
                     </div>
                     <!-- <div class="rating">★★★★☆</div> -->
                 </div>
